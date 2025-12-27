@@ -1,0 +1,20 @@
+{
+  "name": "memo-brutal",
+  "version": "1.0.0",
+  "description": "Neo-Brutalism Event Tracker on Cloudflare Workers",
+  "main": "worker/index.ts",
+  "scripts": {
+    "start": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@cloudflare/workers-types": "^4.20240405.0",
+    "wrangler": "^3.0.0"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "react",
+    "neo-brutalism"
+  ]
+}
